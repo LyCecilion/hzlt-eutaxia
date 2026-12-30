@@ -1,0 +1,37 @@
+Checks: >
+  -*,
+  clang-analyzer-core.*,
+  clang-analyzer-unix.Malloc,
+  clang-analyzer-unix.MallocSizeof,
+  clang-analyzer-unix.MismatchedDeallocator,
+  clang-analyzer-deadcode.DeadStores,
+  bugprone-sizeof-expression,
+  bugprone-macro-parentheses,
+  bugprone-multiple-statement-macro,
+  bugprone-branch-clone,
+  readability-identifier-naming,
+  readability-misleading-indentation,
+  readability-inconsistent-declaration-parameter-name
+
+WarningsAsErrors: ''
+HeaderFilterRegex: '.*'
+FormatStyle: file
+
+CheckOptions:
+  # Functions
+  readability-identifier-naming.FunctionCase: lower_case
+
+  # Variables and parameters
+  readability-identifier-naming.VariableCase: lower_case
+  readability-identifier-naming.ParameterCase: lower_case
+  readability-identifier-naming.MemberCase: lower_case
+
+  # Types
+  readability-identifier-naming.StructCase: lower_case
+  readability-identifier-naming.TypedefCase: lower_case
+  readability-identifier-naming.EnumCase: lower_case
+  readability-identifier-naming.UnionCase: lower_case
+
+  # Macros and enum constants
+  readability-identifier-naming.MacroDefinitionCase: UPPER_CASE
+  readability-identifier-naming.EnumConstantCase: UPPER_CASE

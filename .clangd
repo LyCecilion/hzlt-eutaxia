@@ -1,0 +1,23 @@
+CompileFlags:
+  CompilationDatabase: build/debug
+  Add:
+    - -xc
+    - -std=c11
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+    - -Wconversion
+    - -Wsign-conversion
+    - -Wshadow
+    - -Wstrict-prototypes
+    - -Wmissing-prototypes
+    - -Wformat=2
+    - -Wundef
+    - -Wvla
+    - -Wdouble-promotion
+    - -Wcast-qual
+    - -Wwrite-strings
+    - -Wswitch-enum
+    - -Wcast-align
+    - -Wpointer-arith
+    - -Wimplicit-fallthrough
